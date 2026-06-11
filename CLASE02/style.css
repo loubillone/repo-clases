@@ -1,0 +1,23 @@
+:root {
+  --primary-color: #3498db;
+  --secondary-color: #2ecc71;
+  --background-color: #1e1f1f;
+}
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding: 6px;
+  scrollbar-color: var(--primary-color) var(--background-color);
+}
+.navbar {
+  background-color: var(--primary-color);
+  padding: 1rem;
+  color: white;
+  text-align: center;
+}

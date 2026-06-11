@@ -1,0 +1,22 @@
+[
+  {
+    "id": 1,
+    "nombre": "Juan",
+    "apellido": "Perez",
+    "legajo": "12345"
+  },
+
+  {
+    "id": 2,
+    "nombre": "Ivan",
+    "apellido": "Gomez",
+    "legajo": "12456"
+  },
+
+  {
+    "id": 3,
+    "nombre": "Lourdes",
+    "apellido": "Billone",
+    "legajo": "12457"
+  }
+]
